@@ -1,0 +1,10 @@
+The peep section lists the various NPCs and Corporations I have used in game. They are broken down into different career sections, doubling up except for Corporations.
+
+### Cops/Corps
+### Fixers/Medias
+### Medtechs/Netrunners
+### Nomads/Rockerboys
+### Solos/Techies
+### Corporations
+
+Each page will list character cards that show their name, role, and a profile pic. Clicking the the card will popup a full description of the character with stats/skills/gear and history/notes.

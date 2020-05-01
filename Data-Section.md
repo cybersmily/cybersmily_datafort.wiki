@@ -2,8 +2,10 @@ This section list various subjects. The data is lists or conversion of existing 
 
 ## CH2 Conersion
 Converting the vehicles from Chrome Book 2 to Max Metal stats.
+http://csmily.net/data/chrome2
 ## In the Media
-Listing books/movies/tvseries/webisodes/anime that is related to Cyberpunk genre or some to inspire a Cyberpunk2020/Red game.
+Listing books/movies/tvseries/webisodes/anime that is related to Cyberpunk genre or some to inspire a Cyberpunk2020/Red 
+http://csmily.net/data/inmediagame.
 ## Master Lists
 These are lists of data from source books  for users to browser and lookup simple details and the source book/page that the item can be found in.
 ## Proteus

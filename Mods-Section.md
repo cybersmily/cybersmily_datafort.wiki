@@ -1,6 +1,6 @@
 This section is a list of house rules and rule modifications over the years. These rules apply to Cyberpunk 2020. 
 
-## [Alt Money](http://csmily.net/mods/money)
+## [Alt Money](http://csmily.net/mods/money){:target="_blank"}
 This is an alternative starting money system.
 ## [Character Build Points](http://csmily.net/mods/cbp)
 Character generation system using points to purchase stats, skills, and funds. 

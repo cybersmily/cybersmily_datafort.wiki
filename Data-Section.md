@@ -9,3 +9,4 @@ These are lists of data from source books  for users to browser and lookup simpl
 ## Proteus
 Conversions of the Netrunner CCG Proteus expansion cards into stats for Cyberpunk 2020.
 
+[[Code Details]]

@@ -8,3 +8,5 @@ The peep section lists the various NPCs and Corporations I have used in game. Th
 ### Corporations
 
 Each page will list character cards that show their name, role, and a profile pic. Clicking the the card will popup a full description of the character with stats/skills/gear and history/notes.
+
+[[Code Details]]

@@ -1,11 +1,12 @@
-# Data
-This section list various subjects. 
+# Data Section
+This section list various subjects. The data is lists or conversion of existing materials.
+
 # CH2 Conersion
 Converting the vehicles from Chrome Book 2 to Max Metal stats.
-#In the Media
+# In the Media
 Listing books/movies/tvseries/webisodes/anime that is related to Cyberpunk genre or some to inspire a Cyberpunk2020/Red game.
-#Master Lists
+# Master Lists
 These are lists of data from source books  for users to browser and lookup simple details and the source book/page that the item can be found in.
-#Proteus
+# Proteus
 Conversions of the Netrunner CCG Proteus expansion cards into stats for Cyberpunk 2020.
 

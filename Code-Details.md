@@ -6,7 +6,7 @@ Data is stored in static json files that reside under the /json folder. The sub-
 
 There is a Shared directory in which shared components, directives, models, modules, pipes, and services are stored. This includes the top navigation and footer details.
 
-### [[Section/App Moduless]]
+### [[Section/App Modules]]
 Breakdown of the different sections within the site and the modules.
 ### [[Shared Modules/Components/objects]]
 Covers the shared objects within the different modules

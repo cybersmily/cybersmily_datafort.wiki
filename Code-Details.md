@@ -6,11 +6,10 @@ Data is stored in static json files that reside under the /json folder. The sub-
 
 There is a Shared directory in which shared components, directives, models, modules, pipes, and services are stored. This includes the top navigation and footer details.
 
-## [[Data Section Code]]
-## [[Mod Section Code]]
-## [[Shop Section Code]]
-## [[Peeps Section Code]]
-## [[Gigs Section Code]]
-## [[Apps Section Code]]
-## [[DLow Section Code]]
-## [[LDLs SectionCode]]
+### [[Section/App Moduless]]
+Breakdown of the different sections within the site and the modules.
+### [[Shared Modules/Components/objects]]
+Covers the shared objects within the different modules
+### [[Data/JSON/HTML/Asset Files]]
+This covers the data that is loaded. 
+

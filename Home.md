@@ -3,7 +3,7 @@ This is the code base for the cybersmily.net fansite for Cyberpunk 2020/Red. Thi
 
 The site has several sections to choose from
 
-# Data
+# [Data Section]
 Data I have collected. Lists of things (gear, programs, vehicles, stuff) that I have compiled. Most of the content is conversions of other sources to fit with CP 2020 rule set.
 
 # Mods

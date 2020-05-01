@@ -1,4 +1,4 @@
-Data Section|[[Mod Section]]|[[Shop Section]]|[[Peeps Section]]|[[Gigs Section]]|[[Apps Section]]|[[DLow Section]]|[[LDLs Section]]  
+Data Section|[[Mods Section]]|[[Shop Section]]|[[Peeps Section]]|[[Gigs Section]]|[[Apps Section]]|[[DLow Section]]|[[LDL Section]]  
 
 This section list various subjects. The data is lists or conversion of existing materials.
 

@@ -27,6 +27,8 @@ Downloads for use with your game. There's a PC Sheet, image files of maps, and C
 # [[LDLs]]
 Long Distance Links of other dataforts I visit, and. some of the websites I believe are required for use with running and playing CP 2020.
 
+***
+
 
 [[Code Details]]
 Developed using [[Node/Angular Version]].

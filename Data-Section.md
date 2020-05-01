@@ -8,5 +8,3 @@ Listing books/movies/tvseries/webisodes/anime that is related to Cyberpunk genre
 These are lists of data from source books  for users to browser and lookup simple details and the source book/page that the item can be found in.
 ## Proteus
 Conversions of the Netrunner CCG Proteus expansion cards into stats for Cyberpunk 2020.
-
-[[Code Details]]

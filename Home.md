@@ -1,5 +1,5 @@
 # Welcome to the Cybersmily's Datafort wiki!
-This is the code base for the cybersmily.net fansite for Cyberpunk 2020/Red. This is an Angular SPA site.
+This is the code base for the [Cybersmily's Datafort](http://cybersmily.net) fansite for Cyberpunk 2020/Red. This is an Angular SPA site.
 
 The site has several sections to choose from
 
